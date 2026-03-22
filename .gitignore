@@ -1,0 +1,48 @@
+# Binaries
+mktdp
+*.exe
+*.dll
+*.so
+*.dylib
+*.exe~
+
+# Test binary
+*.test
+
+# Test/report output
+*.out
+coverage.out
+coverage.html
+*.coverprofile
+*.prof
+
+# Build artifacts
+/build/
+/dist/
+/bin/
+/tmp/
+
+# Go workspace file
+go.work
+
+# Dependencies/vendor (optional projects)
+vendor/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
